@@ -1,0 +1,31 @@
+# Keystore & signing artifacts
+*.keystore
+*.jks
+*.idsig
+
+# Build outputs
+lsposed_module/out/
+*.apk
+*.dex
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Reverse-engineering dumps, device pulls, screenshots
+apk/
+extract/
+data/
+out/
+*.png
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Large or personal dictionary snapshots
+research/entr0pia_user_dict_3_3
+research/*.current
+research/*.userdb.txt
